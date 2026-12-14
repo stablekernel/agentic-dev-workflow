@@ -1,6 +1,6 @@
 ---
-name: unit-test
-description: use to run unit tests
+name: go-unit-test
+description: run Go unit tests
 ---
 
 ## Setup

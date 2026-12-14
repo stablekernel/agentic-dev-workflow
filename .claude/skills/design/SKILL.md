@@ -5,6 +5,7 @@ description: design a solution for a ticket
 
 ## Setup
 
+- always run named skills
 - @intake
 
 ## Design

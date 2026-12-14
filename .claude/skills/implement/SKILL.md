@@ -5,6 +5,7 @@ description: implement the design for a ticket
 
 ## Setup
 
+- always run named skills
 - @design
 
 ## Branch
@@ -20,5 +21,5 @@ description: implement the design for a ticket
   - include unit tests
   - do not test `main()`
 
-- @unit-test
+- run unit tests
 - save change log as Markdown to `docs/tickets/$ticket.changelog.md`

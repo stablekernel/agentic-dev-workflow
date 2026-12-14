@@ -7,8 +7,8 @@ metadata:
 
 ## Setup
 
+- always run named skills
 - @implement
-- @unit-test
 - if test failures: stop
 
 ## Pull Request

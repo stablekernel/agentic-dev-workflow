@@ -6,6 +6,7 @@ description: add a ticket
 ## Setup
 
 - if no ticket: stop
+- always run named skills
 - do not use atlassian-auth
 
 ## Add
