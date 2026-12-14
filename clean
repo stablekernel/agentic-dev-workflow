@@ -1,2 +1,2 @@
 #!/usr/bin/env bash
-rm -rf ./docs ./cmd ./internal go.mod go.sum
+rm -rf ./docs ./cmd ./internal go.* ./rotter ./tests *.py

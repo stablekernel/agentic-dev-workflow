@@ -1,4 +1,11 @@
-cmd/
 docs/
+
+# Go
+cmd/
 internal/
 go.*
+
+# Python
+rotter/
+tests/
+*.py
